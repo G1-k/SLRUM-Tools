@@ -4,8 +4,11 @@ Small command-line utilities for inspecting Slurm jobs. The tools are designed
 for use on an HPC login node and do not modify or cancel jobs.
 
 <p align="center">
-  <img src="img/active_running.png" alt="Active and running Slurm jobs" width="48%">
-  <img src="img/today.png" alt="Today's Slurm accounting" width="48%">
+  <img src="img/active_running.png" alt="Active and running Slurm jobs" width="90%">
+</p>
+
+<p align="center">
+  <img src="img/today.png" alt="Today's Slurm accounting" width="90%">
 </p>
 
 *Example output: active/running jobs and today's accounting.*
